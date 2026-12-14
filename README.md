@@ -2,7 +2,6 @@
 
 <h1 align="center">性价比机场推荐</h1>
 
-🌐 [在线网页版](https://proxy.20261917.xyz/xingjiabijichang/) · 📊 [节点状态](https://proxy.20261917.xyz/probe/) · 📖 [原创教程](https://proxy.20261917.xyz/guide/)
 
 
 🚀 值得长期持有的高性价比机场精选

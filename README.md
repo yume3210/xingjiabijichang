@@ -294,6 +294,12 @@ ping图：
 [NekoSpeed](https://github.com/yume3210/NekoSpeed)，基于Go语言开发开源测试工具已上线，目前还在持续优化中，欢迎大家提出宝贵的建议，后续测试详情图计划由本项目生成。 
 
 
+---
+## VPS选购与搭建指南
+
+机场适合绝大多数人，但总有一些需求是机场共享节点满足不了的：ChatGPT降智、Claude风控、TikTok/AI 账号需要固定干净的原生IP。这时就该考虑租一台自己的VPS自建节点。
+
+[网络代理VPS选购指南与搭建](https://proxy.20261917.xyz/guide/vps-proxy-guide.html)
 
 ---
 如果您有任何需求、问题或建议，欢迎提出。
